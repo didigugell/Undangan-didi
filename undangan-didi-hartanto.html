@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ulang Tahun Didi Hartanto 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&family=Satisfy&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1B2E4A;
+      --sky: #5B9BD5;
+      --mist: #C8DFF0;
+      --cream: #F7F4EF;
+      --gold: #C9A84C;
+      --white: #FFFFFF;
+      --soft-navy: #2E4A6A;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: var(--cream);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ── Decorative SVG background pattern ── */
+    .page-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, #C8DFF055 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 100% 100%, #5B9BD520 0%, transparent 60%);
+    }
+
+    /* Floating stars */
+    .stars { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .star {
+      position: absolute;
+      width: 6px; height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      opacity: 0;
+      animation: twinkle 4s infinite ease-in-out;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0; transform: scale(0.5); }
+      50% { opacity: 0.7; transform: scale(1.2); }
+    }
+
+    /* ── Container ── */
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--soft-navy) 100%);
+      border-radius: 28px;
+      padding: 52px 32px 44px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 60px #1B2E4A40;
+      margin-bottom: 28px;
+    }
+
+    /* Waves inside hero */
+    .hero::before {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 60px;
+      background: var(--cream);
+      clip-path: ellipse(55% 100% at 50% 100%);
+    }
+
+    /* Moon arcs decoration */
+    .hero-arc {
+      position: absolute;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255,255,255,0.12);
+    }
+    .hero-arc-1 { width: 260px; height: 260px; top: -80px; left: -60px; }
+    .hero-arc-2 { width: 180px; height: 180px; bottom: 20px; right: -40px; border-color: rgba(201,168,76,0.2); }
+
+    .hero-eyebrow {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .hero-name {
+      font-family: 'Satisfy', cursive;
+      font-size: clamp(42px, 10vw, 64px);
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .hero-age {
+      display: inline-block;
+      font-family: 'Playfair Display', serif;
+      font-size: 13px;
+      color: var(--mist);
+      letter-spacing: 1.5px;
+      border: 1px solid rgba(200,223,240,0.3);
+      border-radius: 100px;
+      padding: 5px 20px;
+      margin-bottom: 32px;
+    }
+
+    /* Bear illustration text-art */
+    .bear-emoji {
+      font-size: 72px;
+      display: block;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.3));
+    }
+
+    /* ── BALLOONS row ── */
+    .balloons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 16px 0 0;
+    }
+    .balloon {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+    .balloon span:first-child {
+      font-size: 28px;
+      animation: float 3s ease-in-out infinite;
+    }
+    .balloon:nth-child(2) span:first-child { animation-delay: 0.5s; }
+    .balloon:nth-child(3) span:first-child { animation-delay: 1s; }
+    .balloon:nth-child(4) span:first-child { animation-delay: 1.5s; }
+    .balloon span.string {
+      width: 1px; height: 16px;
+      background: rgba(255,255,255,0.4);
+      display: block;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 24px rgba(27,46,74,0.08);
+      margin-bottom: 20px;
+    }
+
+    .card-label {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--sky);
+      font-weight: 500;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--mist);
+    }
+
+    /* ── INFO ROWS ── */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .info-item {
+      background: var(--cream);
+      border-radius: 14px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .info-item .icon { font-size: 22px; }
+    .info-item .label {
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--sky);
+      font-weight: 500;
+    }
+    .info-item .value {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      color: var(--navy);
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .info-item.wide {
+      grid-column: 1 / -1;
+    }
+
+    /* ── COUNTDOWN ── */
+    .countdown-wrap {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .cd-box {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--soft-navy) 100%);
+      border-radius: 16px;
+      padding: 18px 14px 14px;
+      text-align: center;
+      min-width: 72px;
+      box-shadow: 0 8px 24px rgba(27,46,74,0.2);
+      position: relative;
+      overflow: hidden;
+    }
+    .cd-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .cd-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1;
+      display: block;
+    }
+    .cd-label {
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--mist);
+      margin-top: 6px;
+      display: block;
+    }
+
+    .countdown-msg {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--soft-navy);
+      font-style: italic;
+    }
+    .countdown-msg.party { color: var(--gold); font-size: 16px; font-weight: 600; font-style: normal; }
+
+    /* ── MAP ── */
+    .map-container {
+      border-radius: 16px;
+      overflow: hidden;
+      height: 280px;
+      margin-bottom: 14px;
+      border: 2px solid var(--mist);
+    }
+    .map-container iframe {
+      width: 100%; height: 100%; border: none;
+    }
+    .map-address {
+      font-size: 13px;
+      color: var(--soft-navy);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .map-address .pin { font-size: 18px; flex-shrink: 0; }
+
+    /* ── COMMENTS ── */
+    .comment-form { margin-bottom: 28px; }
+    .comment-form input,
+    .comment-form textarea {
+      width: 100%;
+      border: 1.5px solid var(--mist);
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      color: var(--navy);
+      background: var(--cream);
+      outline: none;
+      transition: border-color 0.2s;
+      margin-bottom: 10px;
+      resize: vertical;
+    }
+    .comment-form input:focus,
+    .comment-form textarea:focus {
+      border-color: var(--sky);
+      background: var(--white);
+    }
+    .btn-send {
+      background: linear-gradient(135deg, var(--sky), var(--navy));
+      color: var(--white);
+      border: none;
+      border-radius: 12px;
+      padding: 13px 28px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.2s, transform 0.1s;
+      letter-spacing: 0.5px;
+    }
+    .btn-send:hover { opacity: 0.9; }
+    .btn-send:active { transform: scale(0.98); }
+
+    .comment-list { display: flex; flex-direction: column; gap: 14px; }
+    .comment-item {
+      background: var(--cream);
+      border-radius: 14px;
+      padding: 16px 18px;
+      border-left: 3px solid var(--sky);
+    }
+    .comment-author {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+    .comment-text {
+      font-size: 14px;
+      color: #4A5568;
+      line-height: 1.6;
+    }
+    .comment-time {
+      font-size: 11px;
+      color: #9AA8B6;
+      margin-top: 6px;
+    }
+    .no-comments {
+      text-align: center;
+      color: #9AA8B6;
+      font-size: 13px;
+      padding: 24px;
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 12px;
+      color: #9AA8B6;
+    }
+    .footer strong { color: var(--navy); }
+
+    /* Divider stars */
+    .divider {
+      text-align: center;
+      margin: 8px 0;
+      color: var(--gold);
+      font-size: 14px;
+      letter-spacing: 8px;
+    }
+
+    @media (max-width: 400px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .cd-box { min-width: 60px; padding: 14px 10px 10px; }
+      .cd-num { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page-bg"></div>
+<div class="stars" id="stars"></div>
+
+<div class="container">
+
+  <!-- ── HERO ── -->
+  <div class="hero">
+    <div class="hero-arc hero-arc-1"></div>
+    <div class="hero-arc hero-arc-2"></div>
+
+    <p class="hero-eyebrow">✦ You are cordially invited ✦</p>
+    <span class="bear-emoji">🐻</span>
+    <h1 class="hero-name">Didi Hartanto</h1>
+    <span class="hero-age">Genap 1 Tahun 🎉</span>
+
+    <div class="balloons">
+      <div class="balloon"><span>🔵</span><span class="string"></span></div>
+      <div class="balloon"><span>🩵</span><span class="string"></span></div>
+      <div class="balloon"><span>⚪</span><span class="string"></span></div>
+      <div class="balloon"><span>🔵</span><span class="string"></span></div>
+    </div>
+  </div>
+
+  <!-- ── DETAIL ACARA ── -->
+  <div class="card">
+    <p class="card-label">Detail Acara</p>
+    <div class="info-grid">
+      <div class="info-item">
+        <span class="icon">📅</span>
+        <span class="label">Tanggal</span>
+        <span class="value">Sabtu, 28 Juni 2026</span>
+      </div>
+      <div class="info-item">
+        <span class="icon">🕐</span>
+        <span class="label">Waktu</span>
+        <span class="value">Pukul 11.00 – Selesai</span>
+      </div>
+      <div class="info-item wide">
+        <span class="icon">📍</span>
+        <span class="label">Tempat</span>
+        <span class="value">Cherlixir Billiard & Cafe<br>Komplek Cemara Asri</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── COUNTDOWN ── -->
+  <div class="card">
+    <p class="card-label">Hitung Mundur</p>
+    <div class="countdown-wrap">
+      <div class="cd-box"><span class="cd-num" id="cd-days">--</span><span class="cd-label">Hari</span></div>
+      <div class="cd-box"><span class="cd-num" id="cd-hours">--</span><span class="cd-label">Jam</span></div>
+      <div class="cd-box"><span class="cd-num" id="cd-mins">--</span><span class="cd-label">Menit</span></div>
+      <div class="cd-box"><span class="cd-num" id="cd-secs">--</span><span class="cd-label">Detik</span></div>
+    </div>
+    <p class="countdown-msg" id="cd-msg">menuju hari spesial Didi 🎂</p>
+  </div>
+
+  <!-- ── MAPS ── -->
+  <div class="card">
+    <p class="card-label">Lokasi Acara</p>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.017808673893!2d98.71469197487093!3d3.6151299964027424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30312cd65a1e0a25%3A0xdae3b3e7b1c4f3c8!2sCherlixir%20Billiard%20%26%20Cafe!5e0!3m2!1sid!2sid!4v1718990000000!5m2!1sid!2sid"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Lokasi Cherlixir Billiard & Cafe">
+      </iframe>
+    </div>
+    <div class="map-address">
+      <span class="pin">📌</span>
+      <span>Cherlixir Billiard & Cafe, Komplek Cemara Asri, Jl. Boulevard Blok C5 No.52-54-58, Medan Estate, Kec. Percut Sei Tuan, Medan, Sumatera Utara 20221</span>
+    </div>
+  </div>
+
+  <!-- ── KOMENTAR ── -->
+  <div class="card">
+    <p class="card-label">💬 Tulis Ucapan</p>
+    <div class="comment-form">
+      <input type="text" id="input-name" placeholder="Nama kamu..." maxlength="50" />
+      <textarea id="input-msg" placeholder="Tulis ucapan atau doa untuk Didi... 🥰" rows="3" maxlength="300"></textarea>
+      <button class="btn-send" onclick="submitComment()">Kirim Ucapan 🎈</button>
+    </div>
+    <div class="divider">· · ·</div>
+    <div style="margin-top:20px">
+      <div class="comment-list" id="comment-list">
+        <div class="no-comments" id="no-comment-msg">Belum ada ucapan. Jadilah yang pertama! 🌟</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Dengan penuh cinta ❤️<br>
+    Kami menantikan kehadiran &amp; doa restumu untuk<br>
+    <strong>Didi Hartanto</strong> — ulang tahun pertamanya ✨
+  </div>
+
+</div>
+
+<script>
+  // ── Stars ──
+  (function(){
+    const c = document.getElementById('stars');
+    for(let i=0;i<28;i++){
+      const s = document.createElement('div');
+      s.className = 'star';
+      s.style.cssText = `
+        left:${Math.random()*100}%;
+        top:${Math.random()*100}%;
+        animation-delay:${(Math.random()*5).toFixed(2)}s;
+        animation-duration:${(3+Math.random()*4).toFixed(2)}s;
+        width:${Math.random()>0.5?4:6}px;
+        height:${Math.random()>0.5?4:6}px;
+      `;
+      c.appendChild(s);
+    }
+  })();
+
+  // ── Countdown ──
+  (function tick(){
+    const target = new Date('2026-06-28T11:00:00');
+    const now = new Date();
+    const diff = target - now;
+
+    const msg = document.getElementById('cd-msg');
+    if(diff <= 0){
+      document.getElementById('cd-days').textContent = '0';
+      document.getElementById('cd-hours').textContent = '0';
+      document.getElementById('cd-mins').textContent = '0';
+      document.getElementById('cd-secs').textContent = '0';
+      msg.textContent = '🎉 Selamat Ulang Tahun Didi! 🎉';
+      msg.className = 'countdown-msg party';
+      return;
+    }
+    const days  = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const mins  = Math.floor((diff % 3600000)  / 60000);
+    const secs  = Math.floor((diff % 60000)    / 1000);
+    document.getElementById('cd-days').textContent  = String(days).padStart(2,'0');
+    document.getElementById('cd-hours').textContent = String(hours).padStart(2,'0');
+    document.getElementById('cd-mins').textContent  = String(mins).padStart(2,'0');
+    document.getElementById('cd-secs').textContent  = String(secs).padStart(2,'0');
+    setTimeout(tick, 1000);
+  })();
+
+  // ── Comments (localStorage) ──
+  const STORAGE_KEY = 'didi_bday_comments_v1';
+
+  function loadComments(){
+    try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+    catch(e){ return []; }
+  }
+  function saveComments(arr){
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(arr)); } catch(e){}
+  }
+  function renderComments(){
+    const arr = loadComments();
+    const list = document.getElementById('comment-list');
+    const empty = document.getElementById('no-comment-msg');
+    list.innerHTML = '';
+    if(arr.length === 0){
+      list.appendChild(empty);
+      return;
+    }
+    [...arr].reverse().forEach(c=>{
+      const el = document.createElement('div');
+      el.className = 'comment-item';
+      el.innerHTML = `
+        <div class="comment-author">👤 ${escHtml(c.name)}</div>
+        <div class="comment-text">${escHtml(c.msg)}</div>
+        <div class="comment-time">${c.time}</div>
+      `;
+      list.appendChild(el);
+    });
+  }
+  function escHtml(s){
+    return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function submitComment(){
+    const name = document.getElementById('input-name').value.trim();
+    const msg  = document.getElementById('input-msg').value.trim();
+    if(!name){ alert('Isi nama kamu dulu ya 😊'); return; }
+    if(!msg)  { alert('Jangan lupa tulis ucapannya! 💌'); return; }
+    const arr = loadComments();
+    const now = new Date();
+    arr.push({
+      name,
+      msg,
+      time: now.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'})
+    });
+    saveComments(arr);
+    document.getElementById('input-name').value = '';
+    document.getElementById('input-msg').value  = '';
+    renderComments();
+  }
+  renderComments();
+</script>
+</body>
+</html>
